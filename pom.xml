@@ -11,7 +11,7 @@
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-                <project.build.resourceEncoding>UTF-8</project.build.resourceEncoding>
+		<project.build.resourceEncoding>UTF-8</project.build.resourceEncoding>
 		<slf4jVersion>1.7.35</slf4jVersion>
 		<junitVersion>4.13.2</junitVersion>
 		<logbackVersion>1.2.10</logbackVersion>
@@ -96,7 +96,7 @@
 			<plugin>
 				<groupId>org.owasp</groupId>
 				<artifactId>dependency-check-maven</artifactId>
-				<version>6.3.1</version>
+				<version>9.1.0</version>
 				<configuration>
 					<failBuildOnCVSS>7</failBuildOnCVSS>
 					<suppressionFiles>
@@ -109,7 +109,7 @@
 						<goals>
 							<goal>check</goal>
 						</goals>
-					 </execution>
+					</execution>
 				</executions>
 			</plugin>
 		</plugins>
